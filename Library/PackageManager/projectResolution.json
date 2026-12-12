@@ -1,0 +1,24 @@
+{
+  "context": {
+    "projectPath": "G:/DD/Packages",
+    "unityVersion": "6000.0.33f1"
+  },
+  "inputs": [
+    "G:\\DD\\Packages\\manifest.json",
+    "G:\\DD\\Packages\\packages-lock.json"
+  ],
+  "outputs": {
+    "com.unity.modules.physics@1.0.0": {
+      "name": "com.unity.modules.physics",
+      "resolvedPath": "G:\\DD\\Library\\PackageCache\\com.unity.modules.physics",
+      "version": "1.0.0",
+      "source": "builtin"
+    },
+    "com.unity.modules.ui@1.0.0": {
+      "name": "com.unity.modules.ui",
+      "resolvedPath": "G:\\DD\\Library\\PackageCache\\com.unity.modules.ui",
+      "version": "1.0.0",
+      "source": "builtin"
+    }
+  }
+}
